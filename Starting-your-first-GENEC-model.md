@@ -20,9 +20,11 @@ We save models outside of the code directories so usually create a folder called
 
 Once in the model folder, you can create the initial input files using the genec_makeini script:
 
-`python /path/to/GENEC/tools/GENEC_launch.py M015Z14S000`
+`/path/to/GENEC/bin/genec_makeini M015Z14S000`
 
-the variable nzmod is set to 1000 by default in the ini_M015Z14S000.com input file. It is often better to change this to 10. You are now ready to start your first GENEC model. To do this, type:
+[Replace "/path/to/GENEC" with the actual path to the GENEC code]
+
+The variable nzmod is set to 1000 by default in the ini_M015Z14S000.com input file. It is often better to change this to 10. You are now ready to start your first GENEC model. To do this, type:
 
 `python /path/to/GENEC/tools/GENEC_launch.py M015Z14S000`
 
