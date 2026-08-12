@@ -28,6 +28,8 @@ the variable nzmod is set to 1000 by default in the ini_M015Z14S000.com input fi
 
 Your terminal windows should then be filled by output as the computation proceeds. To stop the code, type Ctrl-C .
 
+You can now go back to the manual and the [main Wiki page](https://github.com/GESEG/GENEC/wiki).
+
 
 
 
