@@ -6,5 +6,5 @@ If you need/want to restart from another point/series, first use the MakeInput s
 
 `python3 ../../GENEC/tools/MakeInput.py M015Z14S0 4001`
 
-This copies the s file output into a revised *input file. You can then edit the input file to make the changes you want and then restart the model with the launch command above.
+This copies the s file for time step 4001 output into a revised *input file (and uses the content of the corresponding b file to restart the model). You can then edit the input file to make the changes you want and then restart the model with the launch command above.
 
