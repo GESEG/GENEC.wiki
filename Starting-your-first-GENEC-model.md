@@ -24,7 +24,13 @@ Once in the model folder, you can create the initial input files using the genec
 
 [Replace "/path/to/GENEC" with the actual path to the GENEC code]
 
-The variable nzmod is set to 1000 by default in the ini_M015Z14S000.com input file. It is often better to change this to 10. You are now ready to start your first GENEC model. To do this, type:
+You are asked a few questions by this script. You can select zero for all the questions to run your first model.
+The variable `nzmod` is set to 1000 by default in the ini_M015Z14S000.com input file. It is often better to change this to 10. 
+The variable `iauto` is set to `1`. It is easier if you change it to `2`. 
+
+You can also select different options when creating the initial files.
+
+You are now ready to start your first GENEC model. To do this, type:
 
 `python /path/to/GENEC/tools/GENEC_launch.py M015Z14S000`
 
