@@ -28,13 +28,15 @@ You are asked a few questions by this script. You can select zero for all the qu
 The variable `nzmod` is set to 1000 by default in the ini_M015Z14S000.com input file. It is often better to change this to 10. 
 The variable `iauto` is set to `1`. It is easier if you change it to `2`. 
 
-You can also select different options when creating the initial files.
+To reach core collapse, best to change settings for the nuclear reaction network and the equation of state: `3: Chemical network` and select `1: 23 network` . Then select `0` to move to the next step and select `2: PHYSICS inputs` and then `3: ieos` and finally `1 = Timmes`.
+
+You can also select different options when creating the initial files (check the manual for more details).
 
 You are now ready to start your first GENEC model. To do this, type:
 
 `python /path/to/GENEC/tools/GENEC_launch.py M015Z14S000`
 
-Your terminal windows should then be filled by output as the computation proceeds. To stop the code, type Ctrl-C .
+Your terminal windows should then be filled with output as the computation proceeds. To stop the code, type Ctrl-C .
 
 You can now go back to the manual and the [main Wiki page](https://github.com/GESEG/GENEC/wiki).
 
